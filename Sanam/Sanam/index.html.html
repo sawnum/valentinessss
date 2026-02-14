@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's, Shikhu!</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+document.getElementById("slider-photo").onclick = function() {
+  this.play();
+};
+</script>
+</head>
+<body>
+    <header>
+        <h1>To My Dearest Shikhu ❤️</h1>
+    </header>
+
+    <main>
+        <section id="photo-gallery">
+            <div class="photo-card">
+                <img src="1st selfie.jpeg" alt="OUR FRIST PHOTO>
+                <p class="quote">"OUR FRIST SELFIE!!."</p>
+            </div>
+            <div class="photo-card">
+                <img src="best memry.jpeg" alt="The best moment with youu!!">
+                <p class="quote">"HTE BESTT MOMENT WITH YOU!."</p>
+            </div>
+            <div class="photo-card">
+                <img src="my fav photo.jpeg" alt="YOUR  CUTEST PHOTO hehe <3">
+                <p class="quote">"YOUR CUTEST PHTO"</p>
+            </div>
+            <div class="photo-card">
+                <img src="future.jpeg" alt="My future with you">
+                <p class="quote">"MY FUTURE WITH YOU."</p>
+            </div>
+            <!-- Add more photo-card divs for all your photos and gifs -->
+        </section>
+
+        <section id="quote-slider">
+            <button id="slide-button">Next Sweet Message!</button>
+            <div class="slider-content">
+                <video id="slider-photo" width="300"> <source src="haayeee.mp4" type="video/mp4" alt="Our special moment"> </video>
+                <p id="slider-quote">"You are the most beautiful person I know, inside and out."</p>
+            </div>
+        </section>
+
+        <section id="rose-section">
+            <img src="giffff.gif" alt="Animated Rose" id="animated-rose" class="rose">
+            <div id="rose-message" class="hidden">
+                <p class="animated-text">I loveee youuuu sooo muchhhhhhhhhhhhh Shikhuuuuu!</p>
+                <img src="loveee.jpeg" alt="Heart Sticker" class="sticker">
+                <p class="animated-text question">You will be my Valentine? My Wife?</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Happy Valentine's Day!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
